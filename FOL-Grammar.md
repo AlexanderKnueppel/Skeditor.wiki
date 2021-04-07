@@ -15,6 +15,15 @@ All logical operators except <- and <-> are right-associative.
 ## arithmetic operations
 Basic mathmatical symbols.
 
+simple
+(a + b) - c
+
+power
+a^b
+
+power of terms
+(a + b)^((a*b)-c)
+
 **Overview**
 `<table style="width:100%">
   <tr>
@@ -44,7 +53,12 @@ Basic mathmatical symbols.
 </table>`
 
 ## comparison operations
-Operations to compare terms or formulas.
+Operations to compare terms.
+
+terms
+(a + b) > c
+
+a != 3
 
 **Overview**
 `<table style="width:100%">
@@ -107,6 +121,8 @@ The quantifiers for all and exists may contain a single or multiple members.
 
 \forall (x, y, z) (x + y < z)
 
+Furthermore quantifiers may be contained in the domain of an other quantifier.
+
 \forall (x) (\exists(y) (x > y))
 
 **Overview**
@@ -139,8 +155,16 @@ Basic logical operations.
     <td>&</td>
   </tr>
   <tr>
+    <td>logical and</td>
+    <td>&&</td>
+  </tr>
+  <tr>
     <td>or</td>
     <td>|</td>
+  </tr>
+  <tr>
+    <td>logical or</td>
+    <td>||</td>
   </tr>
   <tr>
     <td>implication</td>

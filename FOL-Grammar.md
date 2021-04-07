@@ -1,4 +1,3 @@
-# FOL Grammar overview
 This wiki page is an overview of Skeditor's FOL Grammar.
 
 ### terms and formulas
@@ -16,7 +15,8 @@ All logical operators except <- and <-> are right-associative.
 Basic mathmatical symbols.
 
 simple
-(a + b) - c
+
+`<div style="background-color:#E8E8E8;color:#808080;  border-radius: 0.2em;">(a + b) - c</div>`
 
 power
 a^b
@@ -85,7 +85,10 @@ In this Grammar, function calls without or with several parameters are allowed.
 Note that the parameters are from type number. (?)
 Return type from functiosn may be (?)
 
-f(x)
+simple
+f()
+
+with multiple parameters being passed
 someMethod(parameter1, parameter2)
 
 Qualified identifiers are optional.
@@ -172,7 +175,7 @@ Basic logical operations.
   </tr>
   <tr>
     <td>logical equivalence</td>
-    <td> <-> </td>
+    <td>&lt;-&gt;</td> 
   </tr>
   <tr>
     <td>true, false</td>

@@ -2,8 +2,7 @@ This wiki page is an overview of Skeditor's FOL Grammar.
 
 ### terms and formulas
 
-terms may consist of variables (e.g. a, b, valueX), numbers (e.g. 1, -15, 987), scientific numbers (e.g. 1E-42), arithmetic operations (see below) and functions expecting n parameters.
-
+terms may consist of variables (e.g. a, b, valueX), numbers (e.g. 1, -15, 987), scientific numbers (e.g. 1E-42), arithmetic operations (see below) and functions expecting none or several parameters.
 
 formulas may consist of literals (e.g. a, !a), predicates (e.g. p(t), p()), quantifiers and logical operations (see below).
 
@@ -12,17 +11,16 @@ All arithmetic operators except for ^ are left-associative (i.e., a+b+c equlas (
 All logical operators except <- and <-> are right-associative.
 
 ## arithmetic operations
-Basic mathmatical symbols.
+Basic mathmatical symbols can be used similar to other common grammars.
 
-simple
+simple term<br>
+`(a + b) - c`
 
-`<div style="background-color:#E8E8E8;color:#808080;  border-radius: 0.2em;">(a + b) - c</div>`
+power example<br>
+`a^b`
 
-power
-a^b
-
-power of terms
-(a + b)^((a*b)-c)
+power of terms<br>
+`(a + b)^((a*b)-c)`
 
 **Overview**
 `<table style="width:100%">
@@ -53,12 +51,13 @@ power of terms
 </table>`
 
 ## comparison operations
-Operations to compare terms.
+Operations to compare single variables or numbers/scientific numbers and terms may look like the following example.
 
-terms
-(a + b) > c
+term comparison<br>
+`(a + b) > (c * 3)`
 
-a != 3
+single value comparison<br>
+`a != 3`
 
 **Overview**
 `<table style="width:100%">
@@ -81,18 +80,18 @@ a != 3
 </table>`
 
 ## functions
-In this Grammar, function calls without or with several parameters are allowed.
+In this grammar, function calls without or with several parameters are allowed.
 Note that the parameters are from type number. (?)
 Return type from functiosn may be (?)
 
-simple
-f()
+simple function<br>
+`f()`
 
-with multiple parameters being passed
-someMethod(parameter1, parameter2)
+with multiple parameters being passed<br>
+`someMethod(parameter1, parameter2)`
 
-Qualified identifiers are optional.
-SomeClass.someMethod(someParameter)
+qualified identifiers are allowed<br>
+`SomeClass.someMethod(someParameter)`
 
 When using known functions (see below) the parser checks if the number and format of passed parameter is correct. (?)
 
@@ -116,17 +115,17 @@ When using known functions (see below) the parser checks if the number and forma
   </tr>
 </table>`
 
-
 ## quantifiers
 The quantifiers for all and exists may contain a single or multiple members.
 
-\forall (X) (x < y) 
+simple example for quantifiers<br>
+`\forall (X) (x < y) `
 
-\forall (x, y, z) (x + y < z)
+example with more than one variable<br>
+`\forall (x, y, z) (x + y < z)`
 
-Furthermore quantifiers may be contained in the domain of an other quantifier.
-
-\forall (x) (\exists(y) (x > y))
+quantifiers may be contained in the domain of an other quantifier<br>
+`\forall (x) (\exists(y) (x > y))`
 
 **Overview**
 `<table style="width:100%">

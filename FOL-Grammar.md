@@ -116,7 +116,7 @@ When using known functions (see below) the parser checks if the number and forma
 </table>
 
 ## quantifiers
-The quantifiers for all and exists may contain a single or multiple members.
+The quantifiers _for all_ and _exists_ may contain a single or multiple members.
 
 simple example for quantifiers<br>
 `\forall (X) (x < y) `
@@ -153,20 +153,12 @@ Basic logical operations.
     <th>Syntax</th>
   </tr>
   <tr>
-    <td>and</td>
-    <td>&</td>
+    <td>and, logical and</td>
+    <td>&, &&</td>
   </tr>
   <tr>
-    <td>logical and</td>
-    <td>&&</td>
-  </tr>
-  <tr>
-    <td>or</td>
-    <td>|</td>
-  </tr>
-  <tr>
-    <td>logical or</td>
-    <td>||</td>
+    <td>or, logical or</td>
+    <td>|, ||</td>
   </tr>
   <tr>
     <td>implication</td>

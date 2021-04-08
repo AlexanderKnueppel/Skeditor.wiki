@@ -103,15 +103,15 @@ When using known functions (see below) the parser checks if the number and forma
   </tr>
   <tr>
     <td>sinus, cosinus, tangens</td>
-    <td>sin(x), cos(x), tan(x)</td>
+    <td>\sin(x), \cos(x), \tan(x)</td>
   </tr>
   <tr>
     <td>maximum, minimum</td>
-    <td>max(x, y), min(x,y)</td>
+    <td>\max(x, y), \min(x,y)</td>
   </tr>
   <tr>
     <td>absolute value</td>
-    <td>abs(x)</td>
+    <td>\abs(x)</td>
   </tr>
 </table>
 

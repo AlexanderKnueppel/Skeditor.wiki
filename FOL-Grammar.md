@@ -60,7 +60,7 @@ single value comparison<br>
 `a != 3`
 
 **Overview**
-`<table style="width:100%">
+<table style="width:100%">
   <tr>
     <th>Operation</th>
     <th>Syntax</th>
@@ -77,7 +77,7 @@ single value comparison<br>
     <td>greater or equals, smaller or equals</td>
     <td>>=, <=</td>
   </tr>
-</table>`
+</table>
 
 ## functions
 In this grammar, function calls without or with several parameters are allowed.
@@ -96,7 +96,7 @@ qualified identifiers are allowed<br>
 When using known functions (see below) the parser checks if the number and format of passed parameter are correct. (?)
 
 **Overview of known functions**
-`<table style="width:100%">
+<table style="width:100%">
   <tr>
     <th>Operation</th>
     <th>Syntax</th>
@@ -113,7 +113,7 @@ When using known functions (see below) the parser checks if the number and forma
     <td>absolute value</td>
     <td>abs(x)</td>
   </tr>
-</table>`
+</table>
 
 ## quantifiers
 The quantifiers for all and exists may contain a single or multiple members.
@@ -128,7 +128,7 @@ quantifiers may be contained in the domain of an other quantifier<br>
 `\forall (x) (\exists(y) (x > y))`
 
 **Overview**
-`<table style="width:100%">
+<table style="width:100%">
   <tr>
     <th>Operation</th>
     <th>Syntax</th>
@@ -141,13 +141,13 @@ quantifiers may be contained in the domain of an other quantifier<br>
     <td>Exists</td>
     <td>\exists</td>
   </tr>
-</table>`
+</table>
 
 ## logical operations
 Basic logical operations.
 
 **Examples**
-`<table style="width:100%">
+<table style="width:100%">
   <tr>
     <th>Operation</th>
     <th>Syntax</th>
@@ -180,6 +180,6 @@ Basic logical operations.
     <td>true, false</td>
     <td>\true, \false</td>
   </tr>
-</table>`
+</table>
 
 ### LL-Grammar

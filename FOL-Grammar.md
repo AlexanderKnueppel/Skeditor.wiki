@@ -23,7 +23,7 @@ power of terms<br>
 `(a + b)^((a*b)-c)`
 
 **Overview**
-`<table style="width:100%">
+<table style="width:100%">
   <tr>
     <th>Operation</th>
     <th>Syntax</th>
@@ -48,7 +48,7 @@ power of terms<br>
     <td>power</td>
     <td>^</td>
   </tr>
-</table>`
+</table>
 
 ## comparison operations
 Operations to compare single variables or numbers/scientific numbers and terms may look like the following example.

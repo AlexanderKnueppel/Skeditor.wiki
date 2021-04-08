@@ -82,7 +82,7 @@ single value comparison<br>
 ## functions
 In this grammar, function calls without or with several parameters are allowed.
 Note that the parameters are from type number. (?)
-Return type from functiosn may be (?)
+Return type from functions may be (?)
 
 simple function<br>
 `f()`
@@ -93,7 +93,7 @@ with multiple parameters being passed<br>
 qualified identifiers are allowed<br>
 `SomeClass.someMethod(someParameter)`
 
-When using known functions (see below) the parser checks if the number and format of passed parameter is correct. (?)
+When using known functions (see below) the parser checks if the number and format of passed parameter are correct. (?)
 
 **Overview of known functions**
 `<table style="width:100%">

@@ -2,7 +2,7 @@ This wiki page is an overview of Skeditor's FOL Grammar rules.
 
 ### terms and formulas
 
-terms may consist of variables (e.g. a, b, valueX), numbers (e.g. 1, -15, 987), scientific numbers (e.g. 1E-42), arithmetic operations (see below) and functions expecting none or several parameters.
+terms may consist of variables (e.g. a, b, valueX), numbers (e.g. 1, -15, 987), scientific numbers (e.g. 1E-42), arithmetic operations (see below) and functions (see below).
 
 formulas may consist of predicates (e.g. #p(t), #p()), quantifiers and logical operations (see below). **TODO**
 

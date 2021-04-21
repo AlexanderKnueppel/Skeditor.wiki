@@ -1,4 +1,4 @@
-This wiki page is an overview of Skeditor's FOL Grammar.
+This wiki page is an overview of Skeditor's FOL Grammar rules.
 
 ### terms and formulas
 

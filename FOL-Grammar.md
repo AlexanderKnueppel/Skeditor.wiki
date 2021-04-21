@@ -93,8 +93,8 @@ qualified identifiers are allowed<br>
 `SomeClass.someMethod(someParameter)`
 
 Some common mathematical functions are already specified in the grammar. 
-Known functions have the prefix '\' to be recognized and checked on number of parameters. 
-The following table shows all the known functions.
+Known functions have the prefix '\\' to be recognized and checked on number of parameters. 
+The following table shows the currently known functions.
 
 **Overview of known functions**
 <table style="width:100%">

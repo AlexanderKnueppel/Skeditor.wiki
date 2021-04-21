@@ -4,7 +4,7 @@ This wiki page is an overview of Skeditor's FOL Grammar.
 
 terms may consist of variables (e.g. a, b, valueX), numbers (e.g. 1, -15, 987), scientific numbers (e.g. 1E-42), arithmetic operations (see below) and functions expecting none or several parameters.
 
-formulas may consist of literals (e.g. a, !a), predicates (e.g. p(t), p()), quantifiers and logical operations (see below).
+formulas may consist of predicates (e.g. #p(t), #p()), quantifiers and logical operations (see below). **TODO**
 
 ### order of operations
 All arithmetic operators except for ^ are left-associative (i.e., a+b+c equlas (a+b)+c, whereas a^b^c equals a^(b^c)).
@@ -120,7 +120,7 @@ The following table shows the currently known functions.
 The quantifiers _for all_ and _exists_ may contain a single or multiple members.
 
 simple example for quantifiers<br>
-`\forall (X) (x < y) `
+`\forall (X) (x < y)`
 
 example with more than one variable<br>
 `\forall (x, y, z) (x + y < z)`
@@ -145,7 +145,10 @@ quantifiers may be contained in the domain of an other quantifier<br>
 </table>
 
 ## logical operations
-Basic logical operations.
+This grammar provides basic logical operations to build formulas like
+`(a ∧ b ∧ c) → ¬(a ∨ b)`
+in the following Syntax
+`(#a() & #b() & #c()) -> !(#a() | #b())`
 
 **Examples**
 <table style="width:100%">

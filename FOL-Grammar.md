@@ -83,7 +83,7 @@ single value comparison<br>
 In this grammar, function calls without or with several parameters are allowed.
 Note that function parameters and return type are numbers.
 
-simple function<br>
+Example of a simple function<br>
 `f()`
 
 with multiple parameters being passed<br>

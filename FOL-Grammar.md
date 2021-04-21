@@ -145,9 +145,10 @@ quantifiers may be contained in the domain of an other quantifier<br>
 </table>
 
 ## logical operations
-This grammar provides basic logical operations to build formulas like
+This grammar provides basic logical operations to build formulas like<br>
 `(a ∧ b ∧ c) → ¬(a ∨ b)`
-in the following Syntax
+
+with the following syntax<br>
 `(#a() & #b() & #c()) -> !(#a() | #b())`
 
 **Examples**

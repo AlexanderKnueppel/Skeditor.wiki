@@ -18,7 +18,8 @@ The AirSim plug-in allows to export a project based on a _Skill Graph_ to run (e
 * Start Developer Command Prompt for VS 2019.
 Note: It's generally not a good idea to install AirSim in C drive. This can cause scripts to fail, and requires running VS in Admin mode. Instead clone in a different drive such as D or E.
 * Run build.cmd from the command line. (This will create ready to use plugin bits in the Unreal\Plugins folder that can be dropped into any Unreal) project.
-_Source and further information [here](https://microsoft.github.io/AirSim/build_windows/)._
+<br><br/>
+<br>_Source and further information [here](https://microsoft.github.io/AirSim/build_windows/)._ <br/>
 
 ## Create a project
 Open _Run Configurations_ in Skeditor

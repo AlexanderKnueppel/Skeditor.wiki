@@ -18,9 +18,9 @@ Unzip both.
 
 ## Create a project
 Open _Run Configurations_ in Skeditor
-Set path to a Skill Graph (*.sked)
-Set path to _Visual Studio Solution_ file in AirSim source code folder (AirSim.sln)
-Set path to a new folder where the project will be generated
+* Set path to a Skill Graph (*.sked)
+* Set path to _Visual Studio Solution_ file in AirSim source code folder (AirSim.sln)
+* Set path to a new folder where the project will be generated
 
 ## Run project
 TODO

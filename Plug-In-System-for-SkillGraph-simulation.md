@@ -16,18 +16,18 @@ The AirSim plug-in allows to export a project based on a _Skill Graph_ to run (e
 * Unzip both.
 * Install Visual Studio 2019. Make sure to select Desktop Development with C++ and Windows 10 SDK 10.0.18362 (should be selected by default) while installing VS 2019.
 * Start Developer Command Prompt for VS 2019.
-Note: It's generally not a good idea to install AirSim in C drive. This can cause scripts to fail, and requires running VS in Admin mode. Instead clone in a different drive such as D or E.
-* Run build.cmd from the command line. (This will create ready to use plugin bits in the Unreal\Plugins folder that can be dropped into any Unreal) project.
+<br>_Note: It's generally not a good idea to install AirSim in C drive. This can cause scripts to fail, and requires running VS in Admin mode. Instead clone in a different drive such as D or E._<br/>
+* Run build.cmd from the command line. (This will create ready to use plugin bits in the Unreal\Plugins folder that can be dropped into any Unreal project.)
 <br><br/>
 <br>_Source and further information [here](https://microsoft.github.io/AirSim/build_windows/)._ <br/>
 
 ## Create a project
-Open _Run Configurations_ in Skeditor
+* Open _Run Configurations_ in Skeditor
 * Set path to a Skill Graph (*.sked)
 * Set path to _Visual Studio Solution_ file in AirSim source code folder (AirSim.sln)
 * Create a new folder for the project and set the path in _Project Folder_
-* Run
-* Copy settings.json to user
+* Run (to generate project)
+* Go to the generated project files and copy the settings.json to the AirSim folder in documents.
 
 ## Run project
-**(TODO)**
+* Go to the unziped folder of the downloaded simulation environment and run the executable (for example AirSimNH.exe)

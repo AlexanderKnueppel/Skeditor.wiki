@@ -1,6 +1,4 @@
-# Plug-In System for SkillGraph simulation
-
-## ROS
+# ROS
 TODO
 
-## AirSim
+# AirSim

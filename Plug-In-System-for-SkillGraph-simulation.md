@@ -29,6 +29,7 @@ The AirSim plug-in allows to export a project based on a _Skill Graph_ to run (e
 * Run (to generate project)
 * Go to the generated project files and copy the settings.json to the AirSim folder in documents.
 * Build the generated project (for example with CLion)
+* Implement sensor and actuator behaviour in the generated main.cpp (INSERT CODE HERE annotations)
 
 ## Run project
 * Go to the .exe from the generated and build Skill Graph project and run

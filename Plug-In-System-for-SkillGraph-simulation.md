@@ -13,11 +13,14 @@ TODO
 The AirSim plug-in allows to export a project based on a _Skill Graph_ to run (externally) in an AirSim simulation environment.
 
 ## Installation
-Download simulation environment (for example AirSimNH.zip) [here](https://github.com/Microsoft/AirSim/releases).
-
+Download simulation environment (for example AirSimNH.zip) and Source code (zip) [here](https://github.com/Microsoft/AirSim/releases).
+Unzip both.
 
 ## Create a project
-TODO
+Open _Run Configurations_ in Skeditor
+Set path to a Skill Graph (*.sked)
+Set path to _Visual Studio Solution_ file in AirSim source code folder (AirSim.sln)
+Set path to a new folder where the project will be generated
 
 ## Run project
 TODO

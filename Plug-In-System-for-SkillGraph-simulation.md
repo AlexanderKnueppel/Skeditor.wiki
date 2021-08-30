@@ -28,6 +28,8 @@ The AirSim plug-in allows to export a project based on a _Skill Graph_ to run (e
 * Create a new folder for the project and set the path in _Project Folder_
 * Run (to generate project)
 * Go to the generated project files and copy the settings.json to the AirSim folder in documents.
+* Build the generated project with CMakeList.txt (for example with CLion)
 
 ## Run project
+* Go to the .exe from the generated and build Skill Graph project and run
 * Go to the unziped folder of the downloaded simulation environment and run the executable (for example AirSimNH.exe)
